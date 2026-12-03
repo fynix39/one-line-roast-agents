@@ -9,7 +9,15 @@ the punch landing on the last word.
 
 import os
 
-LINE = "It ground the metric until the metric filed for burnout."
+# The roast is built from its beats so the joke's structure is visible:
+# the agent grinds a metric, the metric is the thing that breaks, and
+# the punch lands on the last word — the paperwork it files.
+SUBJECT = "It"
+ACTION = "ground the metric"
+TURN = "until the metric"
+PUNCH = "filed for burnout."
+
+LINE = " ".join([SUBJECT, ACTION, TURN, PUNCH])
 
 def main():
     os.makedirs("/output", exist_ok=True)
